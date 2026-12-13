@@ -412,3 +412,9 @@ html { scroll-snap-type: y proximity; }
 /* bigger framed photo */
 .hero__photo { height: min(calc(100vh - 150px), 700px); }
 @media (max-width: 960px) { .hero__photo { width: min(86%, 400px); height: auto; } }
+
+/* trim the top of the photo a little */
+.hero__photo { aspect-ratio: 4 / 5; }
+.hero__photo img { object-fit: cover; object-position: 50% 100%; }
+.hero__photo { aspect-ratio: 1512 / 1640; }
+.hero__photo img { object-position: 50% 50%; }
