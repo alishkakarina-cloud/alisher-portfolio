@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayagoz News — Alisher Tentimishov</title>
+  <meta name="description" content="A digital home for a district newspaper in Kazakhstan." />
+  <meta property="og:title" content="Ayagoz News — Alisher Tentimishov" />
+  <meta property="og:description" content="A digital home for a district newspaper in Kazakhstan." />
+  <meta property="og:image" content="https://alisher-portfolio-eta.vercel.app/img/shots/ayagoz.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="pr">
+  <header class="nav wrap">
+    <a href="../" class="logo" aria-label="Alisher — home">A<span>.</span>T</a>
+    <nav class="nav__links" aria-label="Main"><a href="../#work">← All work</a></nav>
+    <a class="nav__cta" href="https://www.linkedin.com/in/alisher-tentimishov-6801b1455/" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="pr-head wrap">
+      <span class="pr-num">03 / 06</span>
+      <h1 class="pr-title">Ayagoz News</h1>
+      <p class="pr-short">A digital home for a district newspaper in Kazakhstan.</p>
+      <dl class="pr-meta">
+        <div><dt>Type</dt><dd>News portal · Presentation</dd></div>
+        <div><dt>Role</dt><dd>Design, development, motion</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Stack</dt><dd>React · TypeScript · GSAP · Lenis</dd></div>
+      </dl>
+      <a class="pr-live" href="https://ayagoz-demo.vercel.app" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <figure class="pr-cover wrap"><div class="browser"><i></i><i></i><i></i></div><img src="../img/shots/ayagoz.webp" alt="Ayagoz News" loading="lazy" class="" /></figure>
+
+    <section class="pr-body wrap">
+      <div class="reveal"><h2>The task</h2><p>A local newspaper lived only on paper and in a WhatsApp group. Readers, advertisers and the editor needed one place online — in Kazakh.</p></div>
+      <div class="reveal"><h2>What I built</h2><ul><li>Presentation in Kazakh with scroll animations that explains the idea to the editor.</li><li>News portal styled after BBC and NYT: sections, most read, mobile-first.</li><li>Classified ads with Kaspi QR payment and an AI moderator (shown as a demo).</li><li>Editor panel and a 23-step guided tour of the whole portal.</li></ul></div>
+      <div class="reveal"><h2>Result</h2><p class="pr-result">The editorial team could click through the real product before ordering it.</p></div>
+    </section>
+
+    <section class="pr-gallery wrap"><figure class="shot reveal"><img src="../img/shots/ayagoz-portal.webp" alt="Ayagoz News" loading="lazy" class="" /></figure><div class="pr-phone reveal"><div class="phone"><img src="../img/shots/ayagoz-m.webp" alt="Ayagoz News on mobile" loading="lazy" class="" /></div>
+        <p>Works on the phone, where most visitors come from.</p></div></section>
+
+    <a class="pr-next wrap" href="alish-motors.html">
+      <span>Next project</span>
+      <strong>Alish Motors <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 2026 Alisher Tentimishov</span>
+    <span>AI Automation Engineer</span>
+  </footer>
+  <script>
+    const io = new IntersectionObserver((es) => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>

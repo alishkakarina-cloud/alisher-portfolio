@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital PTO — Alisher Tentimishov</title>
+  <meta name="description" content="Construction paperwork that fills itself from Telegram." />
+  <meta property="og:title" content="Digital PTO — Alisher Tentimishov" />
+  <meta property="og:description" content="Construction paperwork that fills itself from Telegram." />
+  <meta property="og:image" content="https://alisher-portfolio-eta.vercel.app/img/shots/pto-demo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="pr">
+  <header class="nav wrap">
+    <a href="../" class="logo" aria-label="Alisher — home">A<span>.</span>T</a>
+    <nav class="nav__links" aria-label="Main"><a href="../#work">← All work</a></nav>
+    <a class="nav__cta" href="https://www.linkedin.com/in/alisher-tentimishov-6801b1455/" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="pr-head wrap">
+      <span class="pr-num">01 / 06</span>
+      <h1 class="pr-title">Digital PTO</h1>
+      <p class="pr-short">Construction paperwork that fills itself from Telegram.</p>
+      <dl class="pr-meta">
+        <div><dt>Type</dt><dd>AI system · Web app + Telegram bot</dd></div>
+        <div><dt>Role</dt><dd>Design, development, AI</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Stack</dt><dd>React · Supabase · Telegram Bot API · OpenAI</dd></div>
+      </dl>
+      <a class="pr-live" href="https://pto-demo-nu.vercel.app" target="_blank" rel="noopener">Open the demo <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <figure class="pr-cover wrap"><div class="browser"><i></i><i></i><i></i></div><img src="../img/shots/pto-demo.webp" alt="Digital PTO" loading="lazy" class="" /></figure>
+
+    <section class="pr-body wrap">
+      <div class="reveal"><h2>The task</h2><p>On construction sites, engineers spent evenings retyping the same data into work logs, material requests, hidden-work acts and KS-2 / KS-3 forms. Foremen reported by phone, and papers were always late.</p></div>
+      <div class="reveal"><h2>What I built</h2><ul><li>Telegram bot for foremen: they describe the day’s work in text or a voice note.</li><li>AI turns each message into entries in the right logs, requests and acts.</li><li>Web cabinet for the engineer, the client’s supervisor and the director, with sign-off for acts.</li><li>Estimate, KS-2 / KS-3, drawings, certificates and the as-built registry in one place.</li><li>Built-in 5-minute guided tour, so a new user learns it without a call.</li></ul></div>
+      <div class="reveal"><h2>Result</h2><p class="pr-result">Data is entered once on site and reaches every document automatically.</p></div>
+    </section>
+
+    <section class="pr-gallery wrap"><figure class="shot reveal"><img src="../img/shots/pto-cabinet.webp" alt="Digital PTO" loading="lazy" class="" /></figure><div class="pr-phone reveal"><div class="phone"><img src="../img/shots/pto-demo-m.webp" alt="Digital PTO on mobile" loading="lazy" class="" /></div>
+        <p>Works on the phone, where most visitors come from.</p></div></section>
+
+    <a class="pr-next wrap" href="jewel-ai-seller.html">
+      <span>Next project</span>
+      <strong>AI Sales Department <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 2026 Alisher Tentimishov</span>
+    <span>AI Automation Engineer</span>
+  </footer>
+  <script>
+    const io = new IntersectionObserver((es) => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>

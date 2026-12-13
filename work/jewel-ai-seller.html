@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Sales Department — Alisher Tentimishov</title>
+  <meta name="description" content="An AI consultant that sells jewelry 24/7 — and a pitch to sell it." />
+  <meta property="og:title" content="AI Sales Department — Alisher Tentimishov" />
+  <meta property="og:description" content="An AI consultant that sells jewelry 24/7 — and a pitch to sell it." />
+  <meta property="og:image" content="https://alisher-portfolio-eta.vercel.app/img/shots/jewel.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="pr">
+  <header class="nav wrap">
+    <a href="../" class="logo" aria-label="Alisher — home">A<span>.</span>T</a>
+    <nav class="nav__links" aria-label="Main"><a href="../#work">← All work</a></nav>
+    <a class="nav__cta" href="https://www.linkedin.com/in/alisher-tentimishov-6801b1455/" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="pr-head wrap">
+      <span class="pr-num">02 / 06</span>
+      <h1 class="pr-title">AI Sales Department</h1>
+      <p class="pr-short">An AI consultant that sells jewelry 24/7 — and a pitch to sell it.</p>
+      <dl class="pr-meta">
+        <div><dt>Type</dt><dd>AI agent · Interactive pitch</dd></div>
+        <div><dt>Role</dt><dd>Product, copy, design, development</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Stack</dt><dd>LLM APIs · WhatsApp / Instagram / Telegram · HTML · CSS · JS</dd></div>
+      </dl>
+      <a class="pr-live" href="https://jewel-pitch.vercel.app" target="_blank" rel="noopener">Open the pitch <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <figure class="pr-cover wrap"><div class="browser"><i></i><i></i><i></i></div><img src="../img/shots/jewel.webp" alt="AI Sales Department" loading="lazy" class="" /></figure>
+
+    <section class="pr-body wrap">
+      <div class="reveal"><h2>The task</h2><p>Jewelry stores lose buyers at night and on weekends: nobody answers in messengers, and every custom order needs a designer and a photo studio.</p></div>
+      <div class="reveal"><h2>What I built</h2><ul><li>AI consultant in WhatsApp, Instagram and Telegram: answers in seconds and sends the right part of the collection.</li><li>Ad photos generated from simple product shots — no studio.</li><li>Custom-design sketches for the client in minutes.</li><li>An interactive 9-step pitch site with a live demo chat where the viewer plays the buyer.</li></ul></div>
+      <div class="reveal"><h2>Result</h2><p class="pr-result">The store owner sees the whole sales flow in 5 minutes, before any meeting.</p></div>
+    </section>
+
+    <section class="pr-gallery wrap"><div class="pr-phone reveal"><div class="phone"><img src="../img/shots/jewel-m.webp" alt="AI Sales Department on mobile" loading="lazy" class="" /></div>
+        <p>Works on the phone, where most visitors come from.</p></div></section>
+
+    <a class="pr-next wrap" href="ayagoz-news.html">
+      <span>Next project</span>
+      <strong>Ayagoz News <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 2026 Alisher Tentimishov</span>
+    <span>AI Automation Engineer</span>
+  </footer>
+  <script>
+    const io = new IntersectionObserver((es) => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>

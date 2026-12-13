@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lioness Dress — Alisher Tentimishov</title>
+  <meta name="description" content="Online store for a women’s fashion brand." />
+  <meta property="og:title" content="Lioness Dress — Alisher Tentimishov" />
+  <meta property="og:description" content="Online store for a women’s fashion brand." />
+  <meta property="og:image" content="https://alisher-portfolio-eta.vercel.app/img/shots/lioness.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="pr">
+  <header class="nav wrap">
+    <a href="../" class="logo" aria-label="Alisher — home">A<span>.</span>T</a>
+    <nav class="nav__links" aria-label="Main"><a href="../#work">← All work</a></nav>
+    <a class="nav__cta" href="https://www.linkedin.com/in/alisher-tentimishov-6801b1455/" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="pr-head wrap">
+      <span class="pr-num">05 / 06</span>
+      <h1 class="pr-title">Lioness Dress</h1>
+      <p class="pr-short">Online store for a women’s fashion brand.</p>
+      <dl class="pr-meta">
+        <div><dt>Type</dt><dd>E-commerce · Client project</dd></div>
+        <div><dt>Role</dt><dd>Development, design support</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Stack</dt><dd>TanStack Start · Shopify · Vercel</dd></div>
+      </dl>
+      <a class="pr-live" href="https://lionessdress.com" target="_blank" rel="noopener">Open the store <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <figure class="pr-cover wrap"><div class="browser"><i></i><i></i><i></i></div><img src="../img/shots/lioness.webp" alt="Lioness Dress" loading="lazy" class="" /></figure>
+
+    <section class="pr-body wrap">
+      <div class="reveal"><h2>The task</h2><p>The brand needed its own store with an editorial look, in two languages, with products and checkout managed in Shopify.</p></div>
+      <div class="reveal"><h2>What I built</h2><ul><li>Storefront connected to Shopify: catalog, cart and checkout.</li><li>Russian and English versions.</li><li>Size guide, collections and lookbook pages.</li><li>Ongoing updates and deploys for the client.</li></ul></div>
+      <div class="reveal"><h2>Result</h2><p class="pr-result">The brand sells from its own domain and edits products without a developer.</p></div>
+    </section>
+
+    <section class="pr-gallery wrap"><div class="pr-phone reveal"><div class="phone"><img src="../img/shots/lioness-m.webp" alt="Lioness Dress on mobile" loading="lazy" class="" /></div>
+        <p>Works on the phone, where most visitors come from.</p></div></section>
+
+    <a class="pr-next wrap" href="assel-kruszka.html">
+      <span>Next project</span>
+      <strong>Assel Kruszka <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 2026 Alisher Tentimishov</span>
+    <span>AI Automation Engineer</span>
+  </footer>
+  <script>
+    const io = new IntersectionObserver((es) => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
