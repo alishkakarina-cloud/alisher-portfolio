@@ -107,7 +107,7 @@ def page(i, p):
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../style.css?v=13" />
 </head>
 <body class="pr">
   <header class="nav wrap">
@@ -163,10 +163,12 @@ for i, p in enumerate(P):
 
 def shelf():
     items = "\n".join(
-        f'''      <a class="deck__card" href="{p["slug"]}.html" data-i="{i}" draggable="false">
-        <img src="../img/shots/{p["cover"]}.webp" alt="" draggable="false" />
-        <div class="deck__info"><span>{i + 1:02d}</span><h2>{e(p["title"])}</h2><p>{e(p["short"])}</p></div>
-        <span class="deck__open" aria-hidden="true">↗</span>
+        f'''      <a class="rc" href="{p["slug"]}.html" draggable="false">
+        <figure class="rc__img"><img src="../img/shots/{p["cover"]}.webp" alt="{e(p["title"])}" draggable="false" loading="lazy" /></figure>
+        <div class="rc__meta"><span>{i + 1:02d}</span><span>{p["year"]}</span></div>
+        <h2>{e(p["title"])}</h2>
+        <p>{e(p["short"])}</p>
+        <span class="rc__go">View project <i aria-hidden="true">↗</i></span>
       </a>''' for i, p in enumerate(P))
     names = "".join(f'<button type="button" data-go="{i}">{e(p["title"])}</button>' for i, p in enumerate(P))
     tpl = (ROOT / "work" / "shelf.tpl.html").read_text(encoding="utf-8")
