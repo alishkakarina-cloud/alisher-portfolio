@@ -112,7 +112,7 @@ def page(i, p):
 <body class="pr">
   <header class="nav wrap">
     <a href="../" class="logo" aria-label="Alisher — home">A<span>.</span>T</a>
-    <nav class="nav__links" aria-label="Main"><a href="../#work">← All work</a></nav>
+    <nav class="nav__links" aria-label="Main"><a href="./?p={i}">← All projects</a></nav>
     <a class="nav__cta" href="{LINKEDIN}" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
   </header>
 
@@ -160,6 +160,20 @@ def page(i, p):
 
 for i, p in enumerate(P):
     (ROOT / "work" / f'{p["slug"]}.html').write_text(page(i, p), encoding="utf-8")
+
+def shelf():
+    items = "\n".join(
+        f'''      <a class="deck__card" href="{p["slug"]}.html" data-i="{i}" draggable="false">
+        <img src="../img/shots/{p["cover"]}.webp" alt="" draggable="false" />
+        <div class="deck__info"><span>{i + 1:02d}</span><h2>{e(p["title"])}</h2><p>{e(p["short"])}</p></div>
+        <span class="deck__open" aria-hidden="true">↗</span>
+      </a>''' for i, p in enumerate(P))
+    names = "".join(f'<button type="button" data-go="{i}">{e(p["title"])}</button>' for i, p in enumerate(P))
+    tpl = (ROOT / "work" / "shelf.tpl.html").read_text(encoding="utf-8")
+    return (tpl.replace("{{ITEMS}}", items).replace("{{NAMES}}", names)
+               .replace("{{TOTAL}}", f"{len(P):02d}").replace("{{LINKEDIN}}", LINKEDIN))
+
+(ROOT / "work" / "index.html").write_text(shelf(), encoding="utf-8")
 
 cards = "\n".join(
     f'''        <a class="card reveal" href="work/{p["slug"]}.html">

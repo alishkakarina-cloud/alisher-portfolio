@@ -26,7 +26,7 @@
     <a href="#stage" class="logo" aria-label="Alisher — home">A<span>.</span>T</a>
     <nav class="nav__links" aria-label="Main">
       <a href="#about">About Me</a>
-      <a href="#work">Work</a>
+      <a href="work/">Work</a>
       <a href="#resume">Resume</a>
     </nav>
     <a class="nav__cta" href="https://www.linkedin.com/in/alisher-tentimishov-6801b1455/" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
@@ -76,41 +76,18 @@
     <!-- 03 WORK -->
     <section id="work" class="block wrap">
       <div class="block__head"><span>Selected work</span><span>03</span></div>
-      <div class="cards">
-        <!-- CARDS -->
-        <a class="card reveal" href="work/digital-pto.html">
-          <figure class="card__img"><img src="img/shots/pto-demo.webp" alt="Digital PTO" loading="lazy" /></figure>
-          <div class="card__row"><span class="card__n">01</span><h3>Digital PTO</h3><span class="card__year">2026</span><span class="card__go" aria-hidden="true">↗</span></div>
-          <p>Construction paperwork that fills itself from Telegram.</p>
-        </a>
-        <a class="card reveal" href="work/jewel-ai-seller.html">
-          <figure class="card__img"><img src="img/shots/jewel.webp" alt="AI Sales Department" loading="lazy" /></figure>
-          <div class="card__row"><span class="card__n">02</span><h3>AI Sales Department</h3><span class="card__year">2026</span><span class="card__go" aria-hidden="true">↗</span></div>
-          <p>An AI consultant that sells jewelry 24/7 — and a pitch to sell it.</p>
-        </a>
-        <a class="card reveal" href="work/ayagoz-news.html">
-          <figure class="card__img"><img src="img/shots/ayagoz.webp" alt="Ayagoz News" loading="lazy" /></figure>
-          <div class="card__row"><span class="card__n">03</span><h3>Ayagoz News</h3><span class="card__year">2026</span><span class="card__go" aria-hidden="true">↗</span></div>
-          <p>A digital home for a district newspaper in Kazakhstan.</p>
-        </a>
-        <a class="card reveal" href="work/alish-motors.html">
-          <figure class="card__img"><img src="img/shots/alish-motors.webp" alt="Alish Motors" loading="lazy" /></figure>
-          <div class="card__row"><span class="card__n">04</span><h3>Alish Motors</h3><span class="card__year">2026</span><span class="card__go" aria-hidden="true">↗</span></div>
-          <p>A 3D car dealership site — the car builds itself as you scroll.</p>
-        </a>
-        <a class="card reveal" href="work/lioness-dress.html">
-          <figure class="card__img"><img src="img/shots/lioness.webp" alt="Lioness Dress" loading="lazy" /></figure>
-          <div class="card__row"><span class="card__n">05</span><h3>Lioness Dress</h3><span class="card__year">2026</span><span class="card__go" aria-hidden="true">↗</span></div>
-          <p>Online store for a women’s fashion brand.</p>
-        </a>
-        <a class="card reveal" href="work/assel-kruszka.html">
-          <figure class="card__img"><img src="img/shots/assel.webp" alt="Assel Kruszka" loading="lazy" /></figure>
-          <div class="card__row"><span class="card__n">06</span><h3>Assel Kruszka</h3><span class="card__year">2026</span><span class="card__go" aria-hidden="true">↗</span></div>
-          <p>Luxury fashion store — “Rebellious elegance”.</p>
-        </a>
-        <!-- /CARDS -->
-      </div>
-      <p class="also">Also: an outreach platform for WhatsApp campaigns and a desktop app for car technicians.</p>
+      <a class="teaser reveal" href="work/">
+        <div>
+          <h3>6 projects</h3>
+          <p>AI systems, bots and websites — each with the task, what I built and the result.</p>
+          <span class="teaser__btn">Open projects <i aria-hidden="true">→</i></span>
+        </div>
+        <div class="teaser__stack" aria-hidden="true">
+          <img src="img/shots/jewel.webp" alt="" loading="lazy" />
+          <img src="img/shots/alish-motors.webp" alt="" loading="lazy" />
+          <img src="img/shots/pto-demo.webp" alt="" loading="lazy" />
+        </div>
+      </a>
     </section>
 
     <!-- 04 RESUME -->
@@ -156,13 +133,18 @@
     // curtain: the first screen shrinks and dims while the page slides over it
     const stage = document.getElementById('stage');
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const onScroll = () => {
-      if (reduce || innerWidth <= 960) { stage.style.transform = ''; stage.style.filter = ''; return; }
+    const dim = document.createElement('i'); dim.className = 'stage__dim'; stage.appendChild(dim);
+    let ticking = false, last = -1;
+    const update = () => {
+      ticking = false;
+      if (reduce || innerWidth <= 960) { stage.style.transform = ''; dim.style.opacity = 0; return; }
       const p = Math.min(scrollY / innerHeight, 1);
-      stage.style.transform = `scale(${1 - p * 0.07})`;
-      stage.style.filter = `brightness(${1 - p * 0.35})`;
+      if (p === last) return; last = p;
+      stage.style.transform = `scale(${(1 - p * 0.06).toFixed(4)})`;
+      dim.style.opacity = (p * 0.4).toFixed(3);
     };
-    addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', () => { last = -1; onScroll(); }); update();
     requestAnimationFrame(() => document.body.classList.add('loaded'));
     const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.15 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
