@@ -408,3 +408,7 @@ html { scroll-snap-type: y proximity; }
   .hero__photo { padding: 7px; border-radius: 16px; height: auto; }
   .hero__photo img { border-radius: 10px; }
 }
+
+/* bigger framed photo */
+.hero__photo { height: min(calc(100vh - 150px), 700px); }
+@media (max-width: 960px) { .hero__photo { width: min(86%, 400px); height: auto; } }
