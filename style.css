@@ -345,3 +345,108 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   .meter { grid-column: 1 / -1; grid-row: 3; margin-top: 6px; }
   .score { grid-column: 2; grid-row: 1; }
 }
+
+/* ===== COMPACT PHONE VERSION ===== */
+@media (max-width: 700px) {
+  body { font-size: 14px; }
+  .wrap { width: calc(100% - 32px); }
+  .nav { padding-top: 16px; padding-bottom: 16px; }
+
+  /* hero */
+  .stage .hero { padding-bottom: 28px; }
+  .hello { font-size: 76px; }
+  .intro { font-size: 15px; margin-top: 12px; }
+  .stage .nums { margin-top: 18px; gap: 32px; }
+  .nums dt { font-size: 30px; }
+  .nums sup { font-size: 14px; }
+  .nums dd { font-size: 12px; margin-top: 4px; }
+
+  /* sections */
+  .block { padding-top: 56px; }
+  .sheet > .block:first-child { padding-top: 48px; }
+  .block__head { font-size: 11px; padding-bottom: 10px; margin-bottom: 20px; }
+  .about { gap: 20px; }
+  .about__big { font-size: 21px; line-height: 1.3; }
+  .about__side p { font-size: 14px; }
+  .kv { margin-top: 16px; }
+  .kv li { padding: 9px 0; font-size: 13px; }
+  .kv span { width: 80px; font-size: 12px; }
+
+  /* projects teaser */
+  .teaser { padding: 20px 18px 22px; border-radius: 16px; gap: 18px; }
+  .teaser h3 { font-size: 34px; }
+  .teaser p { font-size: 13px; margin-top: 8px; }
+  .teaser__btn { margin-top: 16px; padding: 9px 10px 9px 16px; font-size: 13px; }
+  .teaser__btn i { width: 24px; height: 24px; }
+  .teaser__stack { width: 78%; align-self: center; }
+
+  /* resume: compact chips */
+  .resume { gap: 26px; }
+  .resume h4 { font-size: 11px; margin-bottom: 10px; }
+  .timeline li { padding-bottom: 14px; }
+  .timeline strong { font-size: 15px; }
+  .timeline em, .timeline span { font-size: 12px; }
+  .list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .list li, .list li:first-child { padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; }
+
+  /* contact + footer */
+  .contact { padding: 64px 0 48px; gap: 18px; }
+  .contact__big { font-size: 40px; }
+  .contact__link { font-size: 14px; margin-bottom: 0; }
+  .footer { padding: 16px 0 24px; font-size: 11px; }
+
+  /* projects shelf */
+  .shelf__head { padding-top: 4px; }
+  .shelf__head h1, .sk-head h1 { font-size: 44px; }
+  .shelf__head p, .sk-head p { font-size: 12px; padding-bottom: 0; }
+  .rail { padding-top: 18px; }
+  .rc__meta { margin-top: 14px; font-size: 11px; }
+  .rc h2 { font-size: 22px; margin-top: 6px; }
+  .rc p { font-size: 13px; margin-top: 6px; }
+  .rc__go { margin-top: 12px; font-size: 12px; }
+  .rc__go i { width: 28px; height: 28px; }
+  .shelf__bar { padding: 18px 0 24px; gap: 16px; }
+  .shelf__arrows button { width: 40px; height: 40px; font-size: 15px; }
+
+  /* project page */
+  .pr-head { padding-top: 20px; }
+  .pr-num { font-size: 11px; }
+  .pr-title { font-size: 42px; margin-top: 8px; }
+  .pr-short { font-size: 15px; margin-top: 12px; }
+  .pr-meta { margin-top: 24px; padding-top: 14px; gap: 14px 16px; }
+  .pr-meta dt { font-size: 10px; }
+  .pr-meta dd { font-size: 13px; margin-top: 4px; }
+  .pr-live { margin-top: 22px; padding: 11px 18px; font-size: 13px; }
+  .pr-cover { margin-top: 24px; border-radius: 10px; }
+  .browser { padding: 8px 10px; gap: 5px; }
+  .browser i { width: 7px; height: 7px; }
+  .pr-body { padding-top: 36px; gap: 24px; }
+  .pr-body h2 { font-size: 11px; padding-bottom: 8px; margin-bottom: 10px; }
+  .pr-body p, .pr-body li { font-size: 14px; }
+  .pr-body ul { gap: 7px; }
+  .pr-result { font-size: 17px !important; }
+  .pr-gallery { padding-top: 32px; gap: 14px; }
+  .shot { border-radius: 10px; }
+  .pr-phone { flex-direction: row; text-align: left; padding: 18px; gap: 16px; border-radius: 12px; }
+  .pr-phone p { font-size: 14px; }
+  .phone { width: 120px; border-width: 5px; border-radius: 20px; }
+  .pr-next { margin-top: 44px; padding: 28px 0 32px; gap: 6px; }
+  .pr-next span { font-size: 11px; }
+  .pr-next strong { font-size: 34px; }
+
+  /* skills: top three as one compact row */
+  .sk-top { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 22px; }
+  .sk-big { padding: 14px 12px; border-radius: 12px; }
+  .sk-big__n { font-size: 30px; }
+  .sk-big__n small { font-size: 11px; }
+  .sk-big h2 { margin-top: 10px; font-size: 14px; }
+  .sk-big p { display: none; }
+  .sk-group { margin-top: 36px; }
+  .sk-group h3 { font-size: 11px; padding-bottom: 8px; }
+  .sk-list li { padding: 11px 0; gap: 6px 12px; }
+  .sk-list span { font-size: 15px; }
+  .sk-list em { display: none; }
+  .meter { grid-row: 2; margin-top: 2px; gap: 3px; }
+  .meter i { height: 5px; }
+  .score { font-size: 15px; }
+}
