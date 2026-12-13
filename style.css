@@ -418,3 +418,24 @@ html { scroll-snap-type: y proximity; }
 .hero__photo img { object-fit: cover; object-position: 50% 100%; }
 .hero__photo { aspect-ratio: 1512 / 1640; }
 .hero__photo img { object-position: 50% 50%; }
+
+/* HARD SKILLS in resume */
+.hs { margin-top: 64px; }
+.hs h4 { margin-bottom: 20px; }
+.hs__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line, #ddd); border: 1px solid var(--line, #ddd); border-radius: 18px; overflow: hidden; counter-reset: hs; }
+.hs__list li { background: var(--bg, #f3f3f2); padding: 26px 24px 22px; display: flex; flex-direction: column; gap: 10px; counter-increment: hs; transition: background .3s; }
+.hs__list li:hover { background: #fff; }
+.hs__list li::before { content: "0" counter(hs); font-size: 12px; color: var(--muted, #888); }
+.hs__list b { font-size: 20px; font-weight: 500; letter-spacing: -.02em; line-height: 1.2; }
+.hs__list p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--ink-2, #444); flex: 1; }
+.hs__list span { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted, #888); }
+@media (max-width: 1000px) { .hs__list { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) {
+  .hs { margin-top: 36px; }
+  .hs__list { grid-template-columns: 1fr; border-radius: 14px; }
+  .hs__list li { padding: 16px 16px 14px; gap: 6px; }
+  .hs__list b { font-size: 16px; }
+  .hs__list p { font-size: 12.5px; }
+}
+.hs { margin: 0 0 56px; }
+@media (max-width: 700px) { .hs { margin: 0 0 32px; } }
