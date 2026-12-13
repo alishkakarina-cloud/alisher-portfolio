@@ -313,3 +313,35 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   }
   .sheet { margin-top: 0; }
 }
+
+/* ===== SKILLS PAGE ===== */
+.skills-page .footer { color: rgba(255,255,255,.4); border-color: rgba(255,255,255,.12); }
+.sk-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding-top: 24px; }
+.sk-head h1 { font-weight: 200; font-size: clamp(54px, 8vw, 120px); letter-spacing: -.055em; line-height: .9; }
+.sk-head p { color: rgba(255,255,255,.5); font-size: 14px; padding-bottom: 10px; max-width: 300px; text-align: right; }
+.sk-top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px; }
+.sk-big { padding: 32px; border-radius: 18px; background: linear-gradient(160deg, #1f1f1f, #161616); border: 1px solid rgba(255,255,255,.08); }
+.sk-big__n { font-weight: 200; font-size: 72px; letter-spacing: -.05em; line-height: 1; }
+.sk-big__n small { font-size: 20px; color: rgba(255,255,255,.4); letter-spacing: 0; margin-left: 4px; }
+.sk-big h2 { margin-top: 40px; font-weight: 400; font-size: 26px; letter-spacing: -.02em; }
+.sk-big p { margin-top: 10px; color: rgba(255,255,255,.6); font-size: 15px; line-height: 1.5; }
+.sk-group { margin-top: 110px; }
+.sk-group h3 { font-size: 13px; font-weight: 400; color: rgba(255,255,255,.45); text-transform: uppercase; letter-spacing: .08em; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,.12); }
+.sk-list li { display: grid; grid-template-columns: 1.1fr 1fr 1.2fr 40px; align-items: center; gap: 24px; padding: 22px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+.sk-list span { font-size: 20px; font-weight: 300; letter-spacing: -.01em; }
+.sk-list em { font-style: normal; font-size: 14px; color: rgba(255,255,255,.45); }
+.meter { display: grid; grid-template-columns: repeat(10, 1fr); gap: 5px; }
+.meter i { height: 8px; border-radius: 3px; background: rgba(255,255,255,.1); }
+.meter i.on { background: #fff; transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.in .meter i.on { transform: none; }
+.score { text-align: right; font-weight: 300; font-size: 20px; }
+@media (max-width: 860px) {
+  .sk-head { flex-direction: column; align-items: flex-start; }
+  .sk-head p { text-align: left; }
+  .sk-top { grid-template-columns: 1fr; }
+  .sk-group { margin-top: 72px; }
+  .sk-list li { grid-template-columns: 1fr 36px; gap: 8px 16px; }
+  .sk-list em { grid-column: 1 / -1; grid-row: 2; }
+  .meter { grid-column: 1 / -1; grid-row: 3; margin-top: 6px; }
+  .score { grid-column: 2; grid-row: 1; }
+}

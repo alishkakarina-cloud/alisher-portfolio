@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skills — Alisher Tentimishov</title>
+  <meta name="description" content="What I do best: AI agents, automation, bots, websites — and how I work." />
+  <meta property="og:title" content="Skills — Alisher Tentimishov" />
+  <meta property="og:image" content="https://alisher-portfolio-eta.vercel.app/img/og.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css?v=14" />
+</head>
+<body class="shelf-page skills-page">
+  <header class="nav wrap">
+    <a href="../" class="logo" aria-label="Alisher — home">A<span>.</span>T</a>
+    <nav class="nav__links" aria-label="Main"><a href="../#about">About Me</a><a href="../work/">Work</a><a href="./" aria-current="page">Skills</a><a href="../#resume">Resume</a></nav>
+    <a class="nav__cta" href="https://www.linkedin.com/in/alisher-tentimishov-6801b1455/" target="_blank" rel="noopener">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="wrap">
+    <section class="sk-head">
+      <h1>Skills</h1>
+      <p>What I do best — and how I work. Scored honestly, from 1 to 10.</p>
+    </section>
+
+    <section class="sk-top" aria-label="Strongest skills">
+      <article class="sk-big reveal"><span class="sk-big__n">9<small>/10</small></span><h2>AI agents</h2><p>Assistants that answer customers, qualify leads and fill in documents — in WhatsApp, Telegram and on the web.</p></article>
+      <article class="sk-big reveal"><span class="sk-big__n">9<small>/10</small></span><h2>Automation</h2><p>Connecting messengers, CRM, tables and AI models into one system that runs without people.</p></article>
+      <article class="sk-big reveal"><span class="sk-big__n">10<small>/10</small></span><h2>Speed</h2><p>From idea to a working product in days, not months. Demo first, then polish.</p></article>
+    </section>
+
+    <section class="sk-group">
+      <h3>Technical</h3>
+      <ul class="sk-list">
+        <li data-s="9"><span>AI agents &amp; LLM APIs</span><em>Claude, OpenAI, prompts, tools</em></li>
+        <li data-s="9"><span>Telegram &amp; WhatsApp bots</span><em>Voice notes, buttons, payments</em></li>
+        <li data-s="8"><span>Workflow automation</span><em>n8n, webhooks, APIs</em></li>
+        <li data-s="9"><span>Websites &amp; landing pages</span><em>React, Next.js, Vercel</em></li>
+        <li data-s="7"><span>Databases &amp; backend</span><em>Supabase, PostgreSQL</em></li>
+        <li data-s="7"><span>3D &amp; motion on the web</span><em>Three.js, GSAP</em></li>
+        <li data-s="7"><span>Android apps</span><em>Car head units, Flutter</em></li>
+      </ul>
+    </section>
+
+    <section class="sk-group">
+      <h3>Creative</h3>
+      <ul class="sk-list">
+        <li data-s="8"><span>UI design</span><em>Clean, modern interfaces</em></li>
+        <li data-s="8"><span>Video editing</span><em>Reels, subtitles, music</em></li>
+        <li data-s="8"><span>Presentations &amp; pitches</span><em>Interactive demos that sell</em></li>
+      </ul>
+    </section>
+
+    <section class="sk-group">
+      <h3>How I work</h3>
+      <ul class="sk-list">
+        <li data-s="10"><span>Learning speed</span><em>New tool today, in production tomorrow</em></li>
+        <li data-s="9"><span>Discipline</span><em>Deadlines and promises kept</em></li>
+        <li data-s="9"><span>Communication</span><em>Clear, fast replies to clients</em></li>
+        <li data-s="9"><span>Problem solving</span><em>Find the cause, not the workaround</em></li>
+        <li data-s="7"><span>English</span><em>Working proficiency</em></li>
+      </ul>
+    </section>
+
+    <a class="pr-next" href="../work/">
+      <span>See it in action</span>
+      <strong>Projects <span aria-hidden="true">→</span></strong>
+    </a>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 2026 Alisher Tentimishov</span>
+    <span>AI Automation Engineer</span>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.sk-list li').forEach((li) => {
+      const s = +li.dataset.s, m = document.createElement('div');
+      m.className = 'meter'; m.setAttribute('role', 'img'); m.setAttribute('aria-label', s + ' out of 10');
+      for (let i = 1; i <= 10; i++) { const b = document.createElement('i'); if (i <= s) b.className = 'on'; b.style.transitionDelay = (i * 45) + 'ms'; m.appendChild(b); }
+      const n = document.createElement('b'); n.className = 'score'; n.textContent = s;
+      li.append(m, n); li.classList.add('reveal');
+    });
+    const io = new IntersectionObserver((es) => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: 0.2 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
